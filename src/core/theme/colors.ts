@@ -1,0 +1,15 @@
+export const palette = {
+  background: '#0B1120',
+  surface: '#131C31',
+  surfaceElevated: '#1A2642',
+  border: '#1E293B',
+  textPrimary: '#F8FAFC',
+  textSecondary: '#94A3B8',
+  accent: '#06B6D4',
+  positive: '#10B981',
+  positiveBg: 'rgba(16, 185, 129, 0.14)',
+  negative: '#EF4444',
+  negativeBg: 'rgba(239, 68, 68, 0.14)',
+  warning: '#F59E0B',
+  warningBg: 'rgba(245, 158, 11, 0.16)',
+} as const;
